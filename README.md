@@ -29,7 +29,7 @@ node dist/cli.js . --fix
 After publishing to npm:
 
 ```bash
-npx rtl-lint . --fix
+npx @ghsihem228/rtl-lint . --fix
 ```
 
 Options:
