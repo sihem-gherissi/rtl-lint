@@ -1,12 +1,12 @@
 {
-  "name": "@sihem-gherissi/rtl-lint",
+  "name": "@ghsihem228/rtl-lint",
   "version": "0.2.0",
   "description": "Fast static linter for Arabic and RTL issues in CSS, Tailwind, React, and React Native.",
   "license": "MIT",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "rtl-lint": "./dist/cli.js"
+    "rtl-lint": "dist/cli.js"
   },
   "files": [
     "dist",
