@@ -1,6 +1,6 @@
 {
   "name": "rtl-lint",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Fast static linter for Arabic and RTL issues in CSS, Tailwind, React, and React Native.",
   "license": "MIT",
   "main": "./dist/index.js",
