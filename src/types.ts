@@ -30,9 +30,16 @@ export interface LinterConfig {
   ignoreRules: string[];
 }
 
+export interface FixResult {
+  file: string;
+  replacements: number;
+  updated: boolean;
+}
+
 export interface CliOptions {
   targetPath: string;
   json: boolean;
+  fix: boolean;
   ignoreRules: string[];
   configPath?: string;
 }
