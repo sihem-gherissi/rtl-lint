@@ -1,0 +1,38 @@
+{
+  "name": "rtl-lint",
+  "version": "0.1.0",
+  "description": "Fast static linter for Arabic and RTL issues in CSS, Tailwind, React, and React Native.",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "rtl-lint": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test tests/rules.test.mjs",
+    "lint:sample": "node dist/cli.js tests/fixtures"
+  },
+  "keywords": [
+    "rtl",
+    "arabic",
+    "linter",
+    "react",
+    "react-native",
+    "tailwind",
+    "css",
+    "i18n"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0"
+  }
+}

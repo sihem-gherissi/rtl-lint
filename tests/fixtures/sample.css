@@ -1,0 +1,13 @@
+.card {
+  margin-left: 16px;
+  padding-right: 12px;
+  left: 0;
+  text-align: left;
+}
+
+.clean {
+  margin-inline-start: 16px;
+  padding-inline-end: 12px;
+  inset-inline-start: 0;
+  text-align: start;
+}

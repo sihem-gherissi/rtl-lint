@@ -1,0 +1,29 @@
+name: rtl-lint
+description: Static linter for Arabic and RTL issues in CSS, Tailwind, React, and React Native.
+inputs:
+  path:
+    description: Directory or file path to scan
+    required: false
+    default: "."
+  ignore-rules:
+    description: Comma-separated rule IDs to ignore
+    required: false
+    default: ""
+  json:
+    description: Output JSON format
+    required: false
+    default: "false"
+runs:
+  using: composite
+  steps:
+    - name: Run rtl-lint
+      shell: bash
+      run: |
+        ARGS="${{ inputs.path }}"
+        if [ -n "${{ inputs.ignore-rules }}" ]; then
+          ARGS="$ARGS --ignore-rules ${{ inputs.ignore-rules }}"
+        fi
+        if [ "${{ inputs.json }}" = "true" ]; then
+          ARGS="$ARGS --json"
+        fi
+        node "${{ github.action_path }}/dist/cli.js" $ARGS
