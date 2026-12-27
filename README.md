@@ -1,5 +1,7 @@
 # rtl-lint
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Static linter and auto-fixer for catching common Arabic and RTL issues in CSS, SCSS, Tailwind CSS, React, and React Native projects. Zero runtime dependencies.
 
 ## Features
@@ -26,7 +28,7 @@ Auto-fix supported directional issues (`RTL001` to `RTL006`):
 node dist/cli.js . --fix
 ```
 
-After publishing to npm:
+Run directly with npx (published on npm):
 
 ```bash
 npx @ghsihem228/rtl-lint . --fix
@@ -83,4 +85,4 @@ npm run lint:sample
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE) for details.
